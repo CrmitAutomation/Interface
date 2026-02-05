@@ -17,21 +17,25 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.openBrowser('')
+WebUI.acceptAlert()
 
-WebUI.maximizeWindow()
-
-WebUI.navigateToUrl('https://sftd1--provar1.sandbox.my.site.com/CRMITCommunity')
-
-WebUI.delay(3)
-
-WebUI.setText(findTestObject('Avishkaar Object Repository/Username'), 'rashmi@crmit.com.community')
-
-WebUI.setText(findTestObject('Avishkaar Object Repository/Password'), 'Password-24')
-
-WebUI.click(findTestObject('Avishkaar Object Repository/Submit'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('Avishkaar Object Repository/HomeTab'))
-
+class BeforeSuiteLogin {
+	
+	  @BeforeTestSuite
+	  def loginOnce() {
+	
+		WebUI.openBrowser('')
+		WebUI.navigateToUrl(GlobalVariable.SF_LOGIN_URL)
+	
+		WebUI.waitForElementVisible(findTestObject('Login/username'), 20)
+		WebUI.setText(findTestObject('Login/username'), GlobalVariable.SF_USERNAME)
+		WebUI.setEncryptedText(findTestObject('Login/password'), GlobalVariable.SF_PASSWORD)
+		WebUI.click(findTestObject('Login/loginButton'))
+	
+		// Wait for Salesforce home page
+		WebUI.waitForElementVisible(
+		  findTestObject('Home/globalSearch'),
+		  30
+		)
+	  }
+	}

@@ -4,4 +4,19 @@
    <name>default</name>
    <tag></tag>
    <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'https://test.salesforce.com'</initValue>
+      <name>SF_LOGIN_URL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'pt11user11@interface.com.uat'</initValue>
+      <name>SF_USERNAME</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'Interface@1'</initValue>
+      <name>SF_PASSWORD</name>
+   </GlobalVariableEntity>
 </GlobalVariableEntities>

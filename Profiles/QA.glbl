@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description></description>
+   <name>QA</name>
+   <tag></tag>
+   <defaultProfile>false</defaultProfile>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'https://test.salesforce.com'</initValue>
+      <name>SF_LOGIN_URL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'shettydiksha.devdas@crmit.com.qa'</initValue>
+      <name>SF_USERNAME</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'DikshaQA@12'</initValue>
+      <name>SF_PASSWORD</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

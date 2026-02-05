@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>InterfaceSuite</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>7a64acc2-b6f7-4f4e-a0b9-d371f397a020</testSuiteGuid>
+   <testCaseLink>
+      <guid>9fc6d3a6-2938-4464-a2c2-64b5791cc616</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Interface/AccountCheck</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>45c9a3ee-d9ce-4405-9dfc-c4ec9092635f</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data/AccountandOrderDetails</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>45c9a3ee-d9ce-4405-9dfc-c4ec9092635f</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>AppName</value>
+         <variableId>4f817abf-6382-43da-a59b-bbd8987db90e</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>45c9a3ee-d9ce-4405-9dfc-c4ec9092635f</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Globalsearch</value>
+         <variableId>3b5fa9d9-6aa2-4bd3-bff7-10b035b25889</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

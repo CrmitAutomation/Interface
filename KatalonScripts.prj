@@ -5,8 +5,9 @@
    <tag></tag>
    <UUID>34198999-8644-4e17-b656-af2e5635c99b</UUID>
    <createdVersion>9.3.1</createdVersion>
-   <freeLicense>false</freeLicense>
+   <freeLicense>true</freeLicense>
    <migratedVersion>5.9.0</migratedVersion>
+   <modifiedVersion>9.3.1</modifiedVersion>
    <pageLoadTimeout>0</pageLoadTimeout>
    <projectFileLocation>C:\Users\sanjay.kumar_crmit\git\KatalonScripts\KatalonScripts.prj</projectFileLocation>
    <sourceContent>

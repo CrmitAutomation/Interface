@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>JustLogin</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>426b3bfb-6568-4b30-b1c9-879c0b731312</testSuiteGuid>
+   <testCaseLink>
+      <guid>a62f40cd-6fc0-4f4f-a5d7-c45777efc463</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Interface/NewLogin</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>3b2480d1-6d6e-4466-9356-1c50de855817</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data/AvishkaarTestDataUAT</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>3b2480d1-6d6e-4466-9356-1c50de855817</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>URL</value>
+         <variableId>1d8b3ad2-9f97-460a-b6e6-8416f4a9703d</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>3b2480d1-6d6e-4466-9356-1c50de855817</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Username</value>
+         <variableId>dc8d1f5f-8e53-4a81-979d-d45d84216e0d</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>3b2480d1-6d6e-4466-9356-1c50de855817</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Password</value>
+         <variableId>655707e1-6e24-4c21-b16c-267ebf475fff</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

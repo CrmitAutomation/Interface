@@ -17,31 +17,17 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Login_Functionality'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.openBrowser('')
 
-WebUI.enhancedClick(findTestObject('Avishkaar Object Repository/Check_In'))
+WebUI.navigateToUrl('https://test.salesforce.com/')
 
-WebUI.delay(3)
+WebUI.maximizeWindow()
 
-WebUI.click(findTestObject('Avishkaar Object Repository/Confirm_Checkin_Checkout'))
+WebUI.setText(findTestObject('InterfaceRepository/Username'), Username)
 
-WebUI.delay(3)
+WebUI.setText(findTestObject('InterfaceRepository/Password'), Password)
 
-WebUI.click(findTestObject('Avishkaar Object Repository/Check_Out'))
+WebUI.click(findTestObject('InterfaceRepository/LoginButton'))
 
-WebUI.delay(3)
-
-WebUI.click(findTestObject('Avishkaar Object Repository/Confirm_Checkin_Checkout'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('Avishkaar Object Repository/AccountName_Click'))
-
-WebUI.delay(3)
-
-WebUI.click(findTestObject('Avishkaar Object Repository/LogOut'))
-
-WebUI.waitForElementPresent(findTestObject('Avishkaar Object Repository/Username'), 0)
-
-WebUI.closeBrowser()
+WebUI.waitForElementPresent(findTestObject('InterfaceRepository/InterfaceLogo'), 10)
 
